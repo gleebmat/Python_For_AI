@@ -43,7 +43,6 @@ Projects that call an LLM read `OPENAI_API_KEY` from a `.env` file. Datasets (`*
 
 ### Machine learning
 - [Full_ML_Churn_Project](./Machine_Learning/Full_ML_Churn_Project/) and [Fitness_Tracker](./Machine_Learning/Fitness_Tracker/): see Highlights
-- [House_Price_Prediction](./Machine_Learning/House_Price_Prediction/): California housing prices with linear regression and random forest
 - [Flight_Price_Prediction](./Machine_Learning/Flight_Price_Prediction/): flight ticket prices with a random forest regressor (R², MAE, RMSE)
 - [Income_Prediction](./Machine_Learning/Income_Prediction/): predicts whether income exceeds $50K (Adult census dataset) with a random forest
 - [Comparison_Sklearn_PyTorch](./Machine_Learning/Comparison_Sklearn_PyTorch/): the same housing regression solved with scikit-learn models
