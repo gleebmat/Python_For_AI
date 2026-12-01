@@ -19,3 +19,8 @@ obj/
 *.tar.gz
 
 data/
+# Editor / tooling leftovers
+.vscode/
+*.code-workspace
+*.egg-info/
+*.log
